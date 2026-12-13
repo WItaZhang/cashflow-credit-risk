@@ -1,0 +1,2 @@
+# Optional figure tooling; separate from model runtime dependencies.
+matplotlib==3.10.8

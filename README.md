@@ -6,21 +6,12 @@ A reproducible risk-scoring pipeline for **C01, C02 and C03**. One XGBoost model
 
 ## Model architecture
 
-```mermaid
-flowchart LR
-    C[Consumer and evaluation date] --> F[History strictly before evaluation date]
-    T[Transaction records] --> F
-    F --> X[4670 fixed cashflow features]
-    Q[Task C01 / C02 / C03] --> O[Fixed task one-hot]
-    X --> S[Shared XGBoost: 600 trees]
-    O --> S
-    S --> M[Shared raw logit]
-    X --> R[Select task residual: 50 trees each]
-    Q --> R
-    M -->|native base_margin| R
-    R --> Z[Total raw logit]
-    Z --> P[One sigmoid: risk score]
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="shared_residual/figures/architecture-dark.svg">
+  <img src="shared_residual/figures/architecture-light.svg" width="1200" alt="4,670 historical cashflow features feed one shared XGBoost model and a task-specific residual. Each consumer uses only the C01, C02 or C03 correction matching their task. The shared raw logit is included once through base_margin, then one sigmoid produces the risk score.">
+</picture>
+
+[Open full-size diagram](shared_residual/figures/architecture-light.svg) · [Figure source](shared_residual/figures/render_architecture.py)
 
 `risk_score = sigmoid(shared_logit(X, task) + task_correction(X))`
 
