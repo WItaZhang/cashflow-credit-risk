@@ -1,4 +1,5 @@
 .venv/
+.venv-*/
 __pycache__/
 *.pyc
 .ruff_cache/
@@ -19,3 +20,11 @@ logs/*
 artifacts/*
 !logs/.gitkeep
 !artifacts/.gitkeep
+
+# Local records, row predictions and fitted model artifacts are never published.
+*.parquet
+*.ubj
+*.joblib
+*.pkl
+*.npy
+*.npz

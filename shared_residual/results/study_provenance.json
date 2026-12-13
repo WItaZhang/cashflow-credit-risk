@@ -1,0 +1,24 @@
+{
+  "description": "Hash receipts of the current independently developed study; no records, row predictions or model artifacts are distributed.",
+  "source_context": "bc42d2d3d798671165dcc71297944cc4d6b21c86caaee249e0c17f54adbe949b",
+  "source_files": {
+    "research_xgb_margin/protocol.md": "5bafa9f7b4ca33123d77fb3c266d7ccd43eb1c42b965e61e3056e1b2dc077b45",
+    "research_xgb_margin/requirements.lock": "85eb445c63ac568d45a52e30befc8190aaaa999372c83c37b8718905fba40ae6",
+    "research_xgb_margin/margin_model.py": "c883fc46851aa60f7e549d130ff482d085f1da5a200526059db831ccd2d88ed3",
+    "research_xgb_margin/metrics.py": "c8ddb5206d7f23546778ae681eaf42ee59181d775ff7d61ca5727587c6d94c11",
+    "research_xgb_margin/run_study.py": "1aad6f0a8257739224adea0d54d7d27b6fa66b1c04817b8f27b2840845e5e37c",
+    "deliverables/xgb_margin/results.csv": "11b61fda4af58971ab8afb8e709aa68b3e8caaa1d9948044433e24368dd4786a",
+    "deliverables/xgb_margin/results.json": "6c3385211d27ebb3280899ba95b0d093d5ea3aeb398170a790cc402b9d55df0b",
+    "deliverables/xgb_margin/fold_task_metrics.csv": "707f264cf3834bad451d81704e97d08321072b8bdd41a24263b725dd4f25c429",
+    "deliverables/xgb_margin/paired_diagnostics.json": "99035c177c3cb08be02288d16db511b7fcf194dd3a6caa585732889503190dab",
+    "deliverables/xgb_margin/manifest.json": "3061010741fc301611cea5bb7ba91c125ce44d503b7660970ce3bae3d8c034de",
+    "research_xgb_margin/audit/completed_results_review.json": "3fdcb3654803b808c1f3f79575d95d4a925e7b732779a78842ce2843024b70aa",
+    "research_xgb_margin/audit/final_check.json": "4125b2d0c1f3242dbf7a44576498d9bfd2788f33ace7958af9a1eb2b23a70de3"
+  },
+  "published_aggregate_files": {
+    "development_results.json": "171a5a6e39399bd60020faeddd903a3afcf0bd4849bdce0640178061c869bfa8",
+    "fold_task_metrics.csv": "707f264cf3834bad451d81704e97d08321072b8bdd41a24263b725dd4f25c429",
+    "paired_diagnostics.json": "99035c177c3cb08be02288d16db511b7fcf194dd3a6caa585732889503190dab",
+    "results.csv": "11b61fda4af58971ab8afb8e709aa68b3e8caaa1d9948044433e24368dd4786a"
+  }
+}

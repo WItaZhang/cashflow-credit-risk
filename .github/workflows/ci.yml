@@ -25,9 +25,9 @@ jobs:
       - name: Install locked environment
         run: uv sync --locked
       - name: Lint
-        run: uv run --frozen ruff check .
+        run: uv run --frozen ruff check src tests scripts
       - name: Format
-        run: uv run --frozen ruff format --check .
+        run: uv run --frozen ruff format --check src tests scripts
       - name: Test
         run: uv run --frozen python -m pytest -q
       - name: Run public demo

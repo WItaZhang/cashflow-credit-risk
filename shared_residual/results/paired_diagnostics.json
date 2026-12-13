@@ -1,0 +1,2802 @@
+{
+  "comparisons": {
+    "shared_xgb": {
+      "shared_xgb": {
+        "macro_auc": {
+          "candidate": 0.7445690863350766,
+          "baseline": 0.7445690863350766,
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "per_task": {
+          "C01": {
+            "candidate": 0.8003616636528029,
+            "baseline": 0.8003616636528029,
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "C02": {
+            "candidate": 0.7147223699606424,
+            "baseline": 0.7147223699606424,
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "C03": {
+            "candidate": 0.7186232253917844,
+            "baseline": 0.7186232253917844,
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "fold_macro_deltas": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "cell_auc_deltas": [
+          {
+            "fold": 0,
+            "task": "C01",
+            "delta": 0.0
+          },
+          {
+            "fold": 0,
+            "task": "C02",
+            "delta": 0.0
+          },
+          {
+            "fold": 0,
+            "task": "C03",
+            "delta": 0.0
+          },
+          {
+            "fold": 1,
+            "task": "C01",
+            "delta": 0.0
+          },
+          {
+            "fold": 1,
+            "task": "C02",
+            "delta": 0.0
+          },
+          {
+            "fold": 1,
+            "task": "C03",
+            "delta": 0.0
+          },
+          {
+            "fold": 2,
+            "task": "C01",
+            "delta": 0.0
+          },
+          {
+            "fold": 2,
+            "task": "C02",
+            "delta": 0.0
+          },
+          {
+            "fold": 2,
+            "task": "C03",
+            "delta": 0.0
+          },
+          {
+            "fold": 3,
+            "task": "C01",
+            "delta": 0.0
+          },
+          {
+            "fold": 3,
+            "task": "C02",
+            "delta": 0.0
+          },
+          {
+            "fold": 3,
+            "task": "C03",
+            "delta": 0.0
+          },
+          {
+            "fold": 4,
+            "task": "C01",
+            "delta": 0.0
+          },
+          {
+            "fold": 4,
+            "task": "C02",
+            "delta": 0.0
+          },
+          {
+            "fold": 4,
+            "task": "C03",
+            "delta": 0.0
+          }
+        ],
+        "bootstrap": {
+          "replicates": 1000,
+          "seed": 20261210,
+          "strata": "task x fixed_fold x binary_label; exact stratum sizes",
+          "paired": true,
+          "conditional_fixed_oof": true,
+          "interval_method": "2.5 and 97.5 percentile of paired candidate-minus-baseline AUC",
+          "implementation": "fixed negative-score ordering plus weighted tie-aware rank counts"
+        },
+        "interpretation": [
+          "Conditional on the fixed existing OOF scores; no retraining or external generalization evaluation.",
+          "Repeated feature/model selection bias and correlated fitted training sets are not removed.",
+          "An interval containing zero does not establish equivalence or non-inferiority; no non-inferiority margin/test is provided."
+        ]
+      },
+      "nested_lr_xgb": {
+        "macro_auc": {
+          "candidate": 0.7445690863350766,
+          "baseline": 0.736691935905109,
+          "delta": 0.007877150429967616,
+          "ci95": [
+            0.0011569519518709029,
+            0.015937195246498462
+          ]
+        },
+        "per_task": {
+          "C01": {
+            "candidate": 0.8003616636528029,
+            "baseline": 0.7725637934498695,
+            "delta": 0.02779787020293345,
+            "ci95": [
+              0.008754269640345586,
+              0.04927742616033753
+            ]
+          },
+          "C02": {
+            "candidate": 0.7147223699606424,
+            "baseline": 0.7197489185547638,
+            "delta": -0.005026548594121327,
+            "ci95": [
+              -0.00884145857710173,
+              -0.0012018383830325393
+            ]
+          },
+          "C03": {
+            "candidate": 0.7186232253917844,
+            "baseline": 0.717763095710694,
+            "delta": 0.0008601296810903936,
+            "ci95": [
+              -0.006579354052061478,
+              0.008030704739219992
+            ]
+          }
+        },
+        "fold_macro_deltas": [
+          0.03326106475960411,
+          0.0002321011441569487,
+          -0.004238858282305524,
+          0.011368898095723834,
+          -0.0012374535673412845
+        ],
+        "cell_auc_deltas": [
+          {
+            "fold": 0,
+            "task": "C01",
+            "delta": 0.10880048221820371
+          },
+          {
+            "fold": 0,
+            "task": "C02",
+            "delta": -0.006039915966386644
+          },
+          {
+            "fold": 0,
+            "task": "C03",
+            "delta": -0.002977371973005183
+          },
+          {
+            "fold": 1,
+            "task": "C01",
+            "delta": -0.0003013863773356773
+          },
+          {
+            "fold": 1,
+            "task": "C02",
+            "delta": -0.00534458509142044
+          },
+          {
+            "fold": 1,
+            "task": "C03",
+            "delta": 0.006342274901226963
+          },
+          {
+            "fold": 2,
+            "task": "C01",
+            "delta": -0.006931886678722021
+          },
+          {
+            "fold": 2,
+            "task": "C02",
+            "delta": -0.007032348804500765
+          },
+          {
+            "fold": 2,
+            "task": "C03",
+            "delta": 0.0012476606363066578
+          },
+          {
+            "fold": 3,
+            "task": "C01",
+            "delta": 0.030741410488245968
+          },
+          {
+            "fold": 3,
+            "task": "C02",
+            "delta": 0.00024613220815750125
+          },
+          {
+            "fold": 3,
+            "task": "C03",
+            "delta": 0.003119151590767477
+          },
+          {
+            "fold": 4,
+            "task": "C01",
+            "delta": 0.006680731364275605
+          },
+          {
+            "fold": 4,
+            "task": "C02",
+            "delta": -0.006962025316455844
+          },
+          {
+            "fold": 4,
+            "task": "C03",
+            "delta": -0.0034310667498441694
+          }
+        ],
+        "bootstrap": {
+          "replicates": 1000,
+          "seed": 20261210,
+          "strata": "task x fixed_fold x binary_label; exact stratum sizes",
+          "paired": true,
+          "conditional_fixed_oof": true,
+          "interval_method": "2.5 and 97.5 percentile of paired candidate-minus-baseline AUC",
+          "implementation": "fixed negative-score ordering plus weighted tie-aware rank counts"
+        },
+        "interpretation": [
+          "Conditional on the fixed existing OOF scores; no retraining or external generalization evaluation.",
+          "Repeated feature/model selection bias and correlated fitted training sets are not removed.",
+          "An interval containing zero does not establish equivalence or non-inferiority; no non-inferiority margin/test is provided."
+        ]
+      }
+    },
+    "task_xgb": {
+      "shared_xgb": {
+        "macro_auc": {
+          "candidate": 0.719261881693441,
+          "baseline": 0.7445690863350766,
+          "delta": -0.025307204641635606,
+          "ci95": [
+            -0.04387218192907538,
+            -0.004515791085368875
+          ]
+        },
+        "per_task": {
+          "C01": {
+            "candidate": 0.7566104078762308,
+            "baseline": 0.8003616636528029,
+            "delta": -0.04375125577657213,
+            "ci95": [
+              -0.09084614225437011,
+              0.0014431384368093114
+            ]
+          },
+          "C02": {
+            "candidate": 0.7159505637698117,
+            "baseline": 0.7147223699606424,
+            "delta": 0.0012281938091692757,
+            "ci95": [
+              -0.007442619505608162,
+              0.009490105957995019
+            ]
+          },
+          "C03": {
+            "candidate": 0.6852246734342804,
+            "baseline": 0.7186232253917844,
+            "delta": -0.033398551957503964,
+            "ci95": [
+              -0.06706206639066899,
+              0.00016099075596896846
+            ]
+          }
+        },
+        "fold_macro_deltas": [
+          0.03251844759039191,
+          -0.030859782510465283,
+          -0.030829804729119115,
+          -0.07130727474475762,
+          -0.02605760881422814
+        ],
+        "cell_auc_deltas": [
+          {
+            "fold": 0,
+            "task": "C01",
+            "delta": 0.0943339361060882
+          },
+          {
+            "fold": 0,
+            "task": "C02",
+            "delta": 0.0029236694677872155
+          },
+          {
+            "fold": 0,
+            "task": "C03",
+            "delta": 0.00029773719730041837
+          },
+          {
+            "fold": 1,
+            "task": "C01",
+            "delta": -0.038276069921639455
+          },
+          {
+            "fold": 1,
+            "task": "C02",
+            "delta": 0.001529535864978837
+          },
+          {
+            "fold": 1,
+            "task": "C03",
+            "delta": -0.0558328134747349
+          },
+          {
+            "fold": 2,
+            "task": "C01",
+            "delta": -0.04490657022302591
+          },
+          {
+            "fold": 2,
+            "task": "C02",
+            "delta": 0.008561884669479602
+          },
+          {
+            "fold": 2,
+            "task": "C03",
+            "delta": -0.05614472863381137
+          },
+          {
+            "fold": 3,
+            "task": "C01",
+            "delta": -0.15009041591320071
+          },
+          {
+            "fold": 3,
+            "task": "C02",
+            "delta": -0.012781293952180084
+          },
+          {
+            "fold": 3,
+            "task": "C03",
+            "delta": -0.05105011436889173
+          },
+          {
+            "fold": 4,
+            "task": "C01",
+            "delta": -0.07981715893108299
+          },
+          {
+            "fold": 4,
+            "task": "C02",
+            "delta": 0.005907172995780696
+          },
+          {
+            "fold": 4,
+            "task": "C03",
+            "delta": -0.004262840507381793
+          }
+        ],
+        "bootstrap": {
+          "replicates": 1000,
+          "seed": 20261210,
+          "strata": "task x fixed_fold x binary_label; exact stratum sizes",
+          "paired": true,
+          "conditional_fixed_oof": true,
+          "interval_method": "2.5 and 97.5 percentile of paired candidate-minus-baseline AUC",
+          "implementation": "fixed negative-score ordering plus weighted tie-aware rank counts"
+        },
+        "interpretation": [
+          "Conditional on the fixed existing OOF scores; no retraining or external generalization evaluation.",
+          "Repeated feature/model selection bias and correlated fitted training sets are not removed.",
+          "An interval containing zero does not establish equivalence or non-inferiority; no non-inferiority margin/test is provided."
+        ]
+      },
+      "nested_lr_xgb": {
+        "macro_auc": {
+          "candidate": 0.719261881693441,
+          "baseline": 0.736691935905109,
+          "delta": -0.01743005421166799,
+          "ci95": [
+            -0.03571862416081428,
+            0.0031885427947874263
+          ]
+        },
+        "per_task": {
+          "C01": {
+            "candidate": 0.7566104078762308,
+            "baseline": 0.7725637934498695,
+            "delta": -0.01595338557363868,
+            "ci95": [
+              -0.06547769740807713,
+              0.033679425356640535
+            ]
+          },
+          "C02": {
+            "candidate": 0.7159505637698117,
+            "baseline": 0.7197489185547638,
+            "delta": -0.0037983547849520516,
+            "ci95": [
+              -0.00919774381271499,
+              0.001352868415298579
+            ]
+          },
+          "C03": {
+            "candidate": 0.6852246734342804,
+            "baseline": 0.717763095710694,
+            "delta": -0.03253842227641357,
+            "ci95": [
+              -0.06089843380782247,
+              -0.005204398948940423
+            ]
+          }
+        },
+        "fold_macro_deltas": [
+          0.06577951234999602,
+          -0.030627681366308335,
+          -0.03506866301142464,
+          -0.05993837664903379,
+          -0.027295062381569424
+        ],
+        "cell_auc_deltas": [
+          {
+            "fold": 0,
+            "task": "C01",
+            "delta": 0.2031344183242919
+          },
+          {
+            "fold": 0,
+            "task": "C02",
+            "delta": -0.0031162464985994287
+          },
+          {
+            "fold": 0,
+            "task": "C03",
+            "delta": -0.0026796347757047645
+          },
+          {
+            "fold": 1,
+            "task": "C01",
+            "delta": -0.03857745629897513
+          },
+          {
+            "fold": 1,
+            "task": "C02",
+            "delta": -0.0038150492264416025
+          },
+          {
+            "fold": 1,
+            "task": "C03",
+            "delta": -0.049490538573507936
+          },
+          {
+            "fold": 2,
+            "task": "C01",
+            "delta": -0.05183845690174793
+          },
+          {
+            "fold": 2,
+            "task": "C02",
+            "delta": 0.001529535864978837
+          },
+          {
+            "fold": 2,
+            "task": "C03",
+            "delta": -0.05489706799750471
+          },
+          {
+            "fold": 3,
+            "task": "C01",
+            "delta": -0.11934900542495475
+          },
+          {
+            "fold": 3,
+            "task": "C02",
+            "delta": -0.012535161744022583
+          },
+          {
+            "fold": 3,
+            "task": "C03",
+            "delta": -0.04793096277812425
+          },
+          {
+            "fold": 4,
+            "task": "C01",
+            "delta": -0.07313642756680738
+          },
+          {
+            "fold": 4,
+            "task": "C02",
+            "delta": -0.0010548523206751481
+          },
+          {
+            "fold": 4,
+            "task": "C03",
+            "delta": -0.007693907257225963
+          }
+        ],
+        "bootstrap": {
+          "replicates": 1000,
+          "seed": 20261210,
+          "strata": "task x fixed_fold x binary_label; exact stratum sizes",
+          "paired": true,
+          "conditional_fixed_oof": true,
+          "interval_method": "2.5 and 97.5 percentile of paired candidate-minus-baseline AUC",
+          "implementation": "fixed negative-score ordering plus weighted tie-aware rank counts"
+        },
+        "interpretation": [
+          "Conditional on the fixed existing OOF scores; no retraining or external generalization evaluation.",
+          "Repeated feature/model selection bias and correlated fitted training sets are not removed.",
+          "An interval containing zero does not establish equivalence or non-inferiority; no non-inferiority margin/test is provided."
+        ]
+      }
+    },
+    "fixed_mean_xgb": {
+      "shared_xgb": {
+        "macro_auc": {
+          "candidate": 0.7421217856930975,
+          "baseline": 0.7445690863350766,
+          "delta": -0.0024473006419790666,
+          "ci95": [
+            -0.011603865312155652,
+            0.007541547944760289
+          ]
+        },
+        "per_task": {
+          "C01": {
+            "candidate": 0.7922242314647379,
+            "baseline": 0.8003616636528029,
+            "delta": -0.008137432188065064,
+            "ci95": [
+              -0.033395368696001605,
+              0.017082831022704446
+            ]
+          },
+          "C02": {
+            "candidate": 0.7196087147939345,
+            "baseline": 0.7147223699606424,
+            "delta": 0.004886344833292089,
+            "ci95": [
+              0.0002317206946069339,
+              0.009154129953669227
+            ]
+          },
+          "C03": {
+            "candidate": 0.7145324108206204,
+            "baseline": 0.7186232253917844,
+            "delta": -0.004090814571164003,
+            "ci95": [
+              -0.018052255241119888,
+              0.010044400650295831
+            ]
+          }
+        },
+        "fold_macro_deltas": [
+          0.026603485337129973,
+          -0.005758362558014429,
+          -0.0016425630681337067,
+          -0.03159341193653842,
+          0.00015434901566124815
+        ],
+        "cell_auc_deltas": [
+          {
+            "fold": 0,
+            "task": "C01",
+            "delta": 0.07052441229656436
+          },
+          {
+            "fold": 0,
+            "task": "C02",
+            "delta": 0.005514705882353033
+          },
+          {
+            "fold": 0,
+            "task": "C03",
+            "delta": 0.003771337832473187
+          },
+          {
+            "fold": 1,
+            "task": "C01",
+            "delta": -0.00874020494273653
+          },
+          {
+            "fold": 1,
+            "task": "C02",
+            "delta": 0.005397327707454269
+          },
+          {
+            "fold": 1,
+            "task": "C03",
+            "delta": -0.013932210438760806
+          },
+          {
+            "fold": 2,
+            "task": "C01",
+            "delta": -0.005424954792043524
+          },
+          {
+            "fold": 2,
+            "task": "C02",
+            "delta": 0.008087201125175802
+          },
+          {
+            "fold": 2,
+            "task": "C03",
+            "delta": -0.007589935537533621
+          },
+          {
+            "fold": 3,
+            "task": "C01",
+            "delta": -0.08016877637130793
+          },
+          {
+            "fold": 3,
+            "task": "C02",
+            "delta": -0.0026547116736990173
+          },
+          {
+            "fold": 3,
+            "task": "C03",
+            "delta": -0.011956747764608089
+          },
+          {
+            "fold": 4,
+            "task": "C01",
+            "delta": -0.016877637130801593
+          },
+          {
+            "fold": 4,
+            "task": "C02",
+            "delta": 0.008087201125175913
+          },
+          {
+            "fold": 4,
+            "task": "C03",
+            "delta": 0.009253483052609868
+          }
+        ],
+        "bootstrap": {
+          "replicates": 1000,
+          "seed": 20261210,
+          "strata": "task x fixed_fold x binary_label; exact stratum sizes",
+          "paired": true,
+          "conditional_fixed_oof": true,
+          "interval_method": "2.5 and 97.5 percentile of paired candidate-minus-baseline AUC",
+          "implementation": "fixed negative-score ordering plus weighted tie-aware rank counts"
+        },
+        "interpretation": [
+          "Conditional on the fixed existing OOF scores; no retraining or external generalization evaluation.",
+          "Repeated feature/model selection bias and correlated fitted training sets are not removed.",
+          "An interval containing zero does not establish equivalence or non-inferiority; no non-inferiority margin/test is provided."
+        ]
+      },
+      "nested_lr_xgb": {
+        "macro_auc": {
+          "candidate": 0.7421217856930975,
+          "baseline": 0.736691935905109,
+          "delta": 0.00542984978798855,
+          "ci95": [
+            -0.0061629944939722466,
+            0.017431910589834513
+          ]
+        },
+        "per_task": {
+          "C01": {
+            "candidate": 0.7922242314647379,
+            "baseline": 0.7725637934498695,
+            "delta": 0.019660438014868387,
+            "ci95": [
+              -0.01403606590315452,
+              0.05491762105686154
+            ]
+          },
+          "C02": {
+            "candidate": 0.7196087147939345,
+            "baseline": 0.7197489185547638,
+            "delta": -0.00014020376082923836,
+            "ci95": [
+              -0.0015225807094989897,
+              0.0012408139943741335
+            ]
+          },
+          "C03": {
+            "candidate": 0.7145324108206204,
+            "baseline": 0.717763095710694,
+            "delta": -0.0032306848900736096,
+            "ci95": [
+              -0.011808375394619952,
+              0.005374841679426819
+            ]
+          }
+        },
+        "fold_macro_deltas": [
+          0.05986455009673408,
+          -0.005526261413857481,
+          -0.005881421350439231,
+          -0.020224513840814584,
+          -0.0010831045516800364
+        ],
+        "cell_auc_deltas": [
+          {
+            "fold": 0,
+            "task": "C01",
+            "delta": 0.17932489451476807
+          },
+          {
+            "fold": 0,
+            "task": "C02",
+            "delta": -0.0005252100840336116
+          },
+          {
+            "fold": 0,
+            "task": "C03",
+            "delta": 0.0007939658594680044
+          },
+          {
+            "fold": 1,
+            "task": "C01",
+            "delta": -0.009041591320072206
+          },
+          {
+            "fold": 1,
+            "task": "C02",
+            "delta": 5.274261603382957e-05
+          },
+          {
+            "fold": 1,
+            "task": "C03",
+            "delta": -0.007589935537533843
+          },
+          {
+            "fold": 2,
+            "task": "C01",
+            "delta": -0.012356841470765545
+          },
+          {
+            "fold": 2,
+            "task": "C02",
+            "delta": 0.001054852320675037
+          },
+          {
+            "fold": 2,
+            "task": "C03",
+            "delta": -0.006342274901226963
+          },
+          {
+            "fold": 3,
+            "task": "C01",
+            "delta": -0.04942736588306196
+          },
+          {
+            "fold": 3,
+            "task": "C02",
+            "delta": -0.002408579465541516
+          },
+          {
+            "fold": 3,
+            "task": "C03",
+            "delta": -0.008837596173840612
+          },
+          {
+            "fold": 4,
+            "task": "C01",
+            "delta": -0.010196905766525988
+          },
+          {
+            "fold": 4,
+            "task": "C02",
+            "delta": 0.0011251758087200692
+          },
+          {
+            "fold": 4,
+            "task": "C03",
+            "delta": 0.005822416302765698
+          }
+        ],
+        "bootstrap": {
+          "replicates": 1000,
+          "seed": 20261210,
+          "strata": "task x fixed_fold x binary_label; exact stratum sizes",
+          "paired": true,
+          "conditional_fixed_oof": true,
+          "interval_method": "2.5 and 97.5 percentile of paired candidate-minus-baseline AUC",
+          "implementation": "fixed negative-score ordering plus weighted tie-aware rank counts"
+        },
+        "interpretation": [
+          "Conditional on the fixed existing OOF scores; no retraining or external generalization evaluation.",
+          "Repeated feature/model selection bias and correlated fitted training sets are not removed.",
+          "An interval containing zero does not establish equivalence or non-inferiority; no non-inferiority margin/test is provided."
+        ]
+      }
+    },
+    "nested_lr_xgb": {
+      "shared_xgb": {
+        "macro_auc": {
+          "candidate": 0.736691935905109,
+          "baseline": 0.7445690863350766,
+          "delta": -0.007877150429967616,
+          "ci95": [
+            -0.015937195246498465,
+            -0.001156951951870903
+          ]
+        },
+        "per_task": {
+          "C01": {
+            "candidate": 0.7725637934498695,
+            "baseline": 0.8003616636528029,
+            "delta": -0.02779787020293345,
+            "ci95": [
+              -0.04927742616033753,
+              -0.008754269640345591
+            ]
+          },
+          "C02": {
+            "candidate": 0.7197489185547638,
+            "baseline": 0.7147223699606424,
+            "delta": 0.005026548594121327,
+            "ci95": [
+              0.001201838383032539,
+              0.00884145857710173
+            ]
+          },
+          "C03": {
+            "candidate": 0.717763095710694,
+            "baseline": 0.7186232253917844,
+            "delta": -0.0008601296810903936,
+            "ci95": [
+              -0.008030704739219992,
+              0.006579354052061476
+            ]
+          }
+        },
+        "fold_macro_deltas": [
+          -0.03326106475960411,
+          -0.0002321011441569487,
+          0.004238858282305524,
+          -0.011368898095723834,
+          0.0012374535673412845
+        ],
+        "cell_auc_deltas": [
+          {
+            "fold": 0,
+            "task": "C01",
+            "delta": -0.10880048221820371
+          },
+          {
+            "fold": 0,
+            "task": "C02",
+            "delta": 0.006039915966386644
+          },
+          {
+            "fold": 0,
+            "task": "C03",
+            "delta": 0.002977371973005183
+          },
+          {
+            "fold": 1,
+            "task": "C01",
+            "delta": 0.0003013863773356773
+          },
+          {
+            "fold": 1,
+            "task": "C02",
+            "delta": 0.00534458509142044
+          },
+          {
+            "fold": 1,
+            "task": "C03",
+            "delta": -0.006342274901226963
+          },
+          {
+            "fold": 2,
+            "task": "C01",
+            "delta": 0.006931886678722021
+          },
+          {
+            "fold": 2,
+            "task": "C02",
+            "delta": 0.007032348804500765
+          },
+          {
+            "fold": 2,
+            "task": "C03",
+            "delta": -0.0012476606363066578
+          },
+          {
+            "fold": 3,
+            "task": "C01",
+            "delta": -0.030741410488245968
+          },
+          {
+            "fold": 3,
+            "task": "C02",
+            "delta": -0.00024613220815750125
+          },
+          {
+            "fold": 3,
+            "task": "C03",
+            "delta": -0.003119151590767477
+          },
+          {
+            "fold": 4,
+            "task": "C01",
+            "delta": -0.006680731364275605
+          },
+          {
+            "fold": 4,
+            "task": "C02",
+            "delta": 0.006962025316455844
+          },
+          {
+            "fold": 4,
+            "task": "C03",
+            "delta": 0.0034310667498441694
+          }
+        ],
+        "bootstrap": {
+          "replicates": 1000,
+          "seed": 20261210,
+          "strata": "task x fixed_fold x binary_label; exact stratum sizes",
+          "paired": true,
+          "conditional_fixed_oof": true,
+          "interval_method": "2.5 and 97.5 percentile of paired candidate-minus-baseline AUC",
+          "implementation": "fixed negative-score ordering plus weighted tie-aware rank counts"
+        },
+        "interpretation": [
+          "Conditional on the fixed existing OOF scores; no retraining or external generalization evaluation.",
+          "Repeated feature/model selection bias and correlated fitted training sets are not removed.",
+          "An interval containing zero does not establish equivalence or non-inferiority; no non-inferiority margin/test is provided."
+        ]
+      },
+      "nested_lr_xgb": {
+        "macro_auc": {
+          "candidate": 0.736691935905109,
+          "baseline": 0.736691935905109,
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "per_task": {
+          "C01": {
+            "candidate": 0.7725637934498695,
+            "baseline": 0.7725637934498695,
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "C02": {
+            "candidate": 0.7197489185547638,
+            "baseline": 0.7197489185547638,
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "C03": {
+            "candidate": 0.717763095710694,
+            "baseline": 0.717763095710694,
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "fold_macro_deltas": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "cell_auc_deltas": [
+          {
+            "fold": 0,
+            "task": "C01",
+            "delta": 0.0
+          },
+          {
+            "fold": 0,
+            "task": "C02",
+            "delta": 0.0
+          },
+          {
+            "fold": 0,
+            "task": "C03",
+            "delta": 0.0
+          },
+          {
+            "fold": 1,
+            "task": "C01",
+            "delta": 0.0
+          },
+          {
+            "fold": 1,
+            "task": "C02",
+            "delta": 0.0
+          },
+          {
+            "fold": 1,
+            "task": "C03",
+            "delta": 0.0
+          },
+          {
+            "fold": 2,
+            "task": "C01",
+            "delta": 0.0
+          },
+          {
+            "fold": 2,
+            "task": "C02",
+            "delta": 0.0
+          },
+          {
+            "fold": 2,
+            "task": "C03",
+            "delta": 0.0
+          },
+          {
+            "fold": 3,
+            "task": "C01",
+            "delta": 0.0
+          },
+          {
+            "fold": 3,
+            "task": "C02",
+            "delta": 0.0
+          },
+          {
+            "fold": 3,
+            "task": "C03",
+            "delta": 0.0
+          },
+          {
+            "fold": 4,
+            "task": "C01",
+            "delta": 0.0
+          },
+          {
+            "fold": 4,
+            "task": "C02",
+            "delta": 0.0
+          },
+          {
+            "fold": 4,
+            "task": "C03",
+            "delta": 0.0
+          }
+        ],
+        "bootstrap": {
+          "replicates": 1000,
+          "seed": 20261210,
+          "strata": "task x fixed_fold x binary_label; exact stratum sizes",
+          "paired": true,
+          "conditional_fixed_oof": true,
+          "interval_method": "2.5 and 97.5 percentile of paired candidate-minus-baseline AUC",
+          "implementation": "fixed negative-score ordering plus weighted tie-aware rank counts"
+        },
+        "interpretation": [
+          "Conditional on the fixed existing OOF scores; no retraining or external generalization evaluation.",
+          "Repeated feature/model selection bias and correlated fitted training sets are not removed.",
+          "An interval containing zero does not establish equivalence or non-inferiority; no non-inferiority margin/test is provided."
+        ]
+      }
+    },
+    "task_d1_r50_mc10": {
+      "shared_xgb": {
+        "macro_auc": {
+          "candidate": 0.7440759239518576,
+          "baseline": 0.7445690863350766,
+          "delta": -0.000493162383218948,
+          "ci95": [
+            -0.00494726471556111,
+            0.003990754509572489
+          ]
+        },
+        "per_task": {
+          "C01": {
+            "candidate": 0.7972674301788226,
+            "baseline": 0.8003616636528029,
+            "delta": -0.0030942334739803012,
+            "ci95": [
+              -0.015073086196503915,
+              0.009072483423749257
+            ]
+          },
+          "C02": {
+            "candidate": 0.7153446589606307,
+            "baseline": 0.7147223699606424,
+            "delta": 0.0006222889999882852,
+            "ci95": [
+              -0.00029539373766384377,
+              0.0015893130458934633
+            ]
+          },
+          "C03": {
+            "candidate": 0.7196156827161195,
+            "baseline": 0.7186232253917844,
+            "delta": 0.000992457324335172,
+            "ci95": [
+              -0.0035892928032666203,
+              0.005420258416983325
+            ]
+          }
+        },
+        "fold_macro_deltas": [
+          0.0054025660285637045,
+          -0.0012988495258684507,
+          -0.00044730505595003134,
+          -0.006397346279055416,
+          0.00027512291621523133
+        ],
+        "cell_auc_deltas": [
+          {
+            "fold": 0,
+            "task": "C01",
+            "delta": 0.019891500904159254
+          },
+          {
+            "fold": 0,
+            "task": "C02",
+            "delta": 8.753501400560193e-05
+          },
+          {
+            "fold": 0,
+            "task": "C03",
+            "delta": -0.0037713378324734093
+          },
+          {
+            "fold": 1,
+            "task": "C01",
+            "delta": -0.006329113924050667
+          },
+          {
+            "fold": 1,
+            "task": "C02",
+            "delta": 0.00045710267229248647
+          },
+          {
+            "fold": 1,
+            "task": "C03",
+            "delta": 0.001975462674152717
+          },
+          {
+            "fold": 2,
+            "task": "C01",
+            "delta": -0.006630500301386344
+          },
+          {
+            "fold": 2,
+            "task": "C02",
+            "delta": 0.0014416315049227135
+          },
+          {
+            "fold": 2,
+            "task": "C03",
+            "delta": 0.0038469536286132033
+          },
+          {
+            "fold": 3,
+            "task": "C01",
+            "delta": -0.023809523809523725
+          },
+          {
+            "fold": 3,
+            "task": "C02",
+            "delta": 0.0005625879043601456
+          },
+          {
+            "fold": 3,
+            "task": "C03",
+            "delta": 0.004054897067997443
+          },
+          {
+            "fold": 4,
+            "task": "C01",
+            "delta": 0.0014064697609001975
+          },
+          {
+            "fold": 4,
+            "task": "C02",
+            "delta": 0.0005625879043600346
+          },
+          {
+            "fold": 4,
+            "task": "C03",
+            "delta": -0.001143688916614427
+          }
+        ],
+        "bootstrap": {
+          "replicates": 1000,
+          "seed": 20261210,
+          "strata": "task x fixed_fold x binary_label; exact stratum sizes",
+          "paired": true,
+          "conditional_fixed_oof": true,
+          "interval_method": "2.5 and 97.5 percentile of paired candidate-minus-baseline AUC",
+          "implementation": "fixed negative-score ordering plus weighted tie-aware rank counts"
+        },
+        "interpretation": [
+          "Conditional on the fixed existing OOF scores; no retraining or external generalization evaluation.",
+          "Repeated feature/model selection bias and correlated fitted training sets are not removed.",
+          "An interval containing zero does not establish equivalence or non-inferiority; no non-inferiority margin/test is provided."
+        ]
+      },
+      "nested_lr_xgb": {
+        "macro_auc": {
+          "candidate": 0.7440759239518576,
+          "baseline": 0.736691935905109,
+          "delta": 0.0073839880467486685,
+          "ci95": [
+            -0.0005897952085168984,
+            0.016692132490607515
+          ]
+        },
+        "per_task": {
+          "C01": {
+            "candidate": 0.7972674301788226,
+            "baseline": 0.7725637934498695,
+            "delta": 0.02470363672895315,
+            "ci95": [
+              0.0018713582479405264,
+              0.05077330721318065
+            ]
+          },
+          "C02": {
+            "candidate": 0.7153446589606307,
+            "baseline": 0.7197489185547638,
+            "delta": -0.004404259594133042,
+            "ci95": [
+              -0.008002768617995742,
+              -0.0006479936383836027
+            ]
+          },
+          "C03": {
+            "candidate": 0.7196156827161195,
+            "baseline": 0.717763095710694,
+            "delta": 0.0018525870054255655,
+            "ci95": [
+              -0.004805596514111797,
+              0.008916354751507613
+            ]
+          }
+        },
+        "fold_macro_deltas": [
+          0.03866363078816781,
+          -0.001066748381711502,
+          -0.004686163338255556,
+          0.004971551816668418,
+          -0.0009623306511260532
+        ],
+        "cell_auc_deltas": [
+          {
+            "fold": 0,
+            "task": "C01",
+            "delta": 0.12869198312236296
+          },
+          {
+            "fold": 0,
+            "task": "C02",
+            "delta": -0.005952380952381042
+          },
+          {
+            "fold": 0,
+            "task": "C03",
+            "delta": -0.006748709805478592
+          },
+          {
+            "fold": 1,
+            "task": "C01",
+            "delta": -0.006630500301386344
+          },
+          {
+            "fold": 1,
+            "task": "C02",
+            "delta": -0.004887482419127953
+          },
+          {
+            "fold": 1,
+            "task": "C03",
+            "delta": 0.00831773757537968
+          },
+          {
+            "fold": 2,
+            "task": "C01",
+            "delta": -0.013562386980108365
+          },
+          {
+            "fold": 2,
+            "task": "C02",
+            "delta": -0.005590717299578052
+          },
+          {
+            "fold": 2,
+            "task": "C03",
+            "delta": 0.005094614264919861
+          },
+          {
+            "fold": 3,
+            "task": "C01",
+            "delta": 0.006931886678722243
+          },
+          {
+            "fold": 3,
+            "task": "C02",
+            "delta": 0.0008087201125176469
+          },
+          {
+            "fold": 3,
+            "task": "C03",
+            "delta": 0.00717404865876492
+          },
+          {
+            "fold": 4,
+            "task": "C01",
+            "delta": 0.008087201125175802
+          },
+          {
+            "fold": 4,
+            "task": "C02",
+            "delta": -0.00639943741209581
+          },
+          {
+            "fold": 4,
+            "task": "C03",
+            "delta": -0.0045747556664585964
+          }
+        ],
+        "bootstrap": {
+          "replicates": 1000,
+          "seed": 20261210,
+          "strata": "task x fixed_fold x binary_label; exact stratum sizes",
+          "paired": true,
+          "conditional_fixed_oof": true,
+          "interval_method": "2.5 and 97.5 percentile of paired candidate-minus-baseline AUC",
+          "implementation": "fixed negative-score ordering plus weighted tie-aware rank counts"
+        },
+        "interpretation": [
+          "Conditional on the fixed existing OOF scores; no retraining or external generalization evaluation.",
+          "Repeated feature/model selection bias and correlated fitted training sets are not removed.",
+          "An interval containing zero does not establish equivalence or non-inferiority; no non-inferiority margin/test is provided."
+        ]
+      }
+    },
+    "task_d2_r50_mc10": {
+      "shared_xgb": {
+        "macro_auc": {
+          "candidate": 0.7440375785396952,
+          "baseline": 0.7445690863350766,
+          "delta": -0.0005315077953813585,
+          "ci95": [
+            -0.005036907013102422,
+            0.003968743260864175
+          ]
+        },
+        "per_task": {
+          "C01": {
+            "candidate": 0.7972674301788226,
+            "baseline": 0.8003616636528029,
+            "delta": -0.0030942334739803012,
+            "ci95": [
+              -0.015073086196503915,
+              0.009072483423749257
+            ]
+          },
+          "C02": {
+            "candidate": 0.716102039972107,
+            "baseline": 0.7147223699606424,
+            "delta": 0.001379670011464551,
+            "ci95": [
+              0.00015925980096682002,
+              0.002626898069354335
+            ]
+          },
+          "C03": {
+            "candidate": 0.7187432654681563,
+            "baseline": 0.7186232253917844,
+            "delta": 0.00012004007637189673,
+            "ci95": [
+              -0.006185726573281199,
+              0.005891132157507704
+            ]
+          }
+        },
+        "fold_macro_deltas": [
+          0.0054761825467603,
+          -0.0010009837099274055,
+          0.00035466274411055654,
+          -0.008504064109752019,
+          0.0010166635519019973
+        ],
+        "cell_auc_deltas": [
+          {
+            "fold": 0,
+            "task": "C01",
+            "delta": 0.019891500904159254
+          },
+          {
+            "fold": 0,
+            "task": "C02",
+            "delta": 0.002591036414565928
+          },
+          {
+            "fold": 0,
+            "task": "C03",
+            "delta": -0.0060539896784439495
+          },
+          {
+            "fold": 1,
+            "task": "C01",
+            "delta": -0.006329113924050667
+          },
+          {
+            "fold": 1,
+            "task": "C02",
+            "delta": 0.0011427566807313827
+          },
+          {
+            "fold": 1,
+            "task": "C03",
+            "delta": 0.0021834061135369565
+          },
+          {
+            "fold": 2,
+            "task": "C01",
+            "delta": -0.006630500301386344
+          },
+          {
+            "fold": 2,
+            "task": "C02",
+            "delta": 0.0012482419127989308
+          },
+          {
+            "fold": 2,
+            "task": "C03",
+            "delta": 0.006446246620919194
+          },
+          {
+            "fold": 3,
+            "task": "C01",
+            "delta": -0.023809523809523725
+          },
+          {
+            "fold": 3,
+            "task": "C02",
+            "delta": 0.0008966244725738814
+          },
+          {
+            "fold": 3,
+            "task": "C03",
+            "delta": -0.0025992929923061014
+          },
+          {
+            "fold": 4,
+            "task": "C01",
+            "delta": 0.0014064697609001975
+          },
+          {
+            "fold": 4,
+            "task": "C02",
+            "delta": 0.001019690576652632
+          },
+          {
+            "fold": 4,
+            "task": "C03",
+            "delta": 0.0006238303181536065
+          }
+        ],
+        "bootstrap": {
+          "replicates": 1000,
+          "seed": 20261210,
+          "strata": "task x fixed_fold x binary_label; exact stratum sizes",
+          "paired": true,
+          "conditional_fixed_oof": true,
+          "interval_method": "2.5 and 97.5 percentile of paired candidate-minus-baseline AUC",
+          "implementation": "fixed negative-score ordering plus weighted tie-aware rank counts"
+        },
+        "interpretation": [
+          "Conditional on the fixed existing OOF scores; no retraining or external generalization evaluation.",
+          "Repeated feature/model selection bias and correlated fitted training sets are not removed.",
+          "An interval containing zero does not establish equivalence or non-inferiority; no non-inferiority margin/test is provided."
+        ]
+      },
+      "nested_lr_xgb": {
+        "macro_auc": {
+          "candidate": 0.7440375785396952,
+          "baseline": 0.736691935905109,
+          "delta": 0.007345642634586258,
+          "ci95": [
+            -0.0008744044515113857,
+            0.01669289592962732
+          ]
+        },
+        "per_task": {
+          "C01": {
+            "candidate": 0.7972674301788226,
+            "baseline": 0.7725637934498695,
+            "delta": 0.02470363672895315,
+            "ci95": [
+              0.0018713582479405264,
+              0.05077330721318065
+            ]
+          },
+          "C02": {
+            "candidate": 0.716102039972107,
+            "baseline": 0.7197489185547638,
+            "delta": -0.0036468785826567762,
+            "ci95": [
+              -0.007276419692349485,
+              3.7817342126721157e-06
+            ]
+          },
+          "C03": {
+            "candidate": 0.7187432654681563,
+            "baseline": 0.717763095710694,
+            "delta": 0.0009801697574622903,
+            "ci95": [
+              -0.006864756422616672,
+              0.008069788653849785
+            ]
+          }
+        },
+        "fold_macro_deltas": [
+          0.03873724730636441,
+          -0.0007688825657704568,
+          -0.0038841955381949678,
+          0.0028648339859718153,
+          -0.00022079001543928722
+        ],
+        "cell_auc_deltas": [
+          {
+            "fold": 0,
+            "task": "C01",
+            "delta": 0.12869198312236296
+          },
+          {
+            "fold": 0,
+            "task": "C02",
+            "delta": -0.003448879551820716
+          },
+          {
+            "fold": 0,
+            "task": "C03",
+            "delta": -0.009031361651449132
+          },
+          {
+            "fold": 1,
+            "task": "C01",
+            "delta": -0.006630500301386344
+          },
+          {
+            "fold": 1,
+            "task": "C02",
+            "delta": -0.004201828410689057
+          },
+          {
+            "fold": 1,
+            "task": "C03",
+            "delta": 0.00852568101476392
+          },
+          {
+            "fold": 2,
+            "task": "C01",
+            "delta": -0.013562386980108365
+          },
+          {
+            "fold": 2,
+            "task": "C02",
+            "delta": -0.0057841068917018346
+          },
+          {
+            "fold": 2,
+            "task": "C03",
+            "delta": 0.0076939072572258516
+          },
+          {
+            "fold": 3,
+            "task": "C01",
+            "delta": 0.006931886678722243
+          },
+          {
+            "fold": 3,
+            "task": "C02",
+            "delta": 0.0011427566807313827
+          },
+          {
+            "fold": 3,
+            "task": "C03",
+            "delta": 0.0005198585984613757
+          },
+          {
+            "fold": 4,
+            "task": "C01",
+            "delta": 0.008087201125175802
+          },
+          {
+            "fold": 4,
+            "task": "C02",
+            "delta": -0.005942334739803212
+          },
+          {
+            "fold": 4,
+            "task": "C03",
+            "delta": -0.002807236431690563
+          }
+        ],
+        "bootstrap": {
+          "replicates": 1000,
+          "seed": 20261210,
+          "strata": "task x fixed_fold x binary_label; exact stratum sizes",
+          "paired": true,
+          "conditional_fixed_oof": true,
+          "interval_method": "2.5 and 97.5 percentile of paired candidate-minus-baseline AUC",
+          "implementation": "fixed negative-score ordering plus weighted tie-aware rank counts"
+        },
+        "interpretation": [
+          "Conditional on the fixed existing OOF scores; no retraining or external generalization evaluation.",
+          "Repeated feature/model selection bias and correlated fitted training sets are not removed.",
+          "An interval containing zero does not establish equivalence or non-inferiority; no non-inferiority margin/test is provided."
+        ]
+      }
+    },
+    "task_d2_r100_mc10": {
+      "shared_xgb": {
+        "macro_auc": {
+          "candidate": 0.7415063783280023,
+          "baseline": 0.7445690863350766,
+          "delta": -0.0030627080070743107,
+          "ci95": [
+            -0.00967811109690459,
+            0.0032824502812650964
+          ]
+        },
+        "per_task": {
+          "C01": {
+            "candidate": 0.7908981314044605,
+            "baseline": 0.8003616636528029,
+            "delta": -0.009463532248342399,
+            "ci95": [
+              -0.027254872413100255,
+              0.007636377335744418
+            ]
+          },
+          "C02": {
+            "candidate": 0.7162567811934899,
+            "baseline": 0.7147223699606424,
+            "delta": 0.0015344112328474768,
+            "ci95": [
+              -0.0002136781400323834,
+              0.0034029085262796896
+            ]
+          },
+          "C03": {
+            "candidate": 0.7173642223860565,
+            "baseline": 0.7186232253917844,
+            "delta": -0.001259003005727899,
+            "ci95": [
+              -0.010659984120682788,
+              0.007001195674776465
+            ]
+          }
+        },
+        "fold_macro_deltas": [
+          0.009312721115266598,
+          -0.002669104664572153,
+          -0.003595933579764954,
+          -0.017581998005965938,
+          -0.000779224900334774
+        ],
+        "cell_auc_deltas": [
+          {
+            "fold": 0,
+            "task": "C01",
+            "delta": 0.030741410488245968
+          },
+          {
+            "fold": 0,
+            "task": "C02",
+            "delta": 0.0025560224089635764
+          },
+          {
+            "fold": 0,
+            "task": "C03",
+            "delta": -0.005359269551409418
+          },
+          {
+            "fold": 1,
+            "task": "C01",
+            "delta": -0.009945750452079571
+          },
+          {
+            "fold": 1,
+            "task": "C02",
+            "delta": 0.0022503516174401383
+          },
+          {
+            "fold": 1,
+            "task": "C03",
+            "delta": -0.00031191515907691425
+          },
+          {
+            "fold": 2,
+            "task": "C01",
+            "delta": -0.015370705244122984
+          },
+          {
+            "fold": 2,
+            "task": "C02",
+            "delta": 0.0017756680731364494
+          },
+          {
+            "fold": 2,
+            "task": "C03",
+            "delta": 0.002807236431690896
+          },
+          {
+            "fold": 3,
+            "task": "C01",
+            "delta": -0.050632911392405
+          },
+          {
+            "fold": 3,
+            "task": "C02",
+            "delta": 7.032348804492106e-05
+          },
+          {
+            "fold": 3,
+            "task": "C03",
+            "delta": -0.0021834061135372895
+          },
+          {
+            "fold": 4,
+            "task": "C01",
+            "delta": -0.002109704641350185
+          },
+          {
+            "fold": 4,
+            "task": "C02",
+            "delta": 0.001019690576652632
+          },
+          {
+            "fold": 4,
+            "task": "C03",
+            "delta": -0.0012476606363066578
+          }
+        ],
+        "bootstrap": {
+          "replicates": 1000,
+          "seed": 20261210,
+          "strata": "task x fixed_fold x binary_label; exact stratum sizes",
+          "paired": true,
+          "conditional_fixed_oof": true,
+          "interval_method": "2.5 and 97.5 percentile of paired candidate-minus-baseline AUC",
+          "implementation": "fixed negative-score ordering plus weighted tie-aware rank counts"
+        },
+        "interpretation": [
+          "Conditional on the fixed existing OOF scores; no retraining or external generalization evaluation.",
+          "Repeated feature/model selection bias and correlated fitted training sets are not removed.",
+          "An interval containing zero does not establish equivalence or non-inferiority; no non-inferiority margin/test is provided."
+        ]
+      },
+      "nested_lr_xgb": {
+        "macro_auc": {
+          "candidate": 0.7415063783280023,
+          "baseline": 0.736691935905109,
+          "delta": 0.004814442422893306,
+          "ci95": [
+            -0.004119496084721148,
+            0.014682690264929429
+          ]
+        },
+        "per_task": {
+          "C01": {
+            "candidate": 0.7908981314044605,
+            "baseline": 0.7725637934498695,
+            "delta": 0.01833433795459105,
+            "ci95": [
+              -0.006631002612015259,
+              0.04754897528631707
+            ]
+          },
+          "C02": {
+            "candidate": 0.7162567811934899,
+            "baseline": 0.7197489185547638,
+            "delta": -0.0034921373612738504,
+            "ci95": [
+              -0.0068946706319658576,
+              -0.00014969669302317834
+            ]
+          },
+          "C03": {
+            "candidate": 0.7173642223860565,
+            "baseline": 0.717763095710694,
+            "delta": -0.00039887332463750536,
+            "ci95": [
+              -0.009049367662904753,
+              0.006913906690107606
+            ]
+          }
+        },
+        "fold_macro_deltas": [
+          0.04257378587487071,
+          -0.002437003520415204,
+          -0.007834791862070478,
+          -0.006213099910242104,
+          -0.0020166784676760585
+        ],
+        "cell_auc_deltas": [
+          {
+            "fold": 0,
+            "task": "C01",
+            "delta": 0.13954189270644968
+          },
+          {
+            "fold": 0,
+            "task": "C02",
+            "delta": -0.003483893557423068
+          },
+          {
+            "fold": 0,
+            "task": "C03",
+            "delta": -0.0083366415244146
+          },
+          {
+            "fold": 1,
+            "task": "C01",
+            "delta": -0.010247136829415249
+          },
+          {
+            "fold": 1,
+            "task": "C02",
+            "delta": -0.0030942334739803012
+          },
+          {
+            "fold": 1,
+            "task": "C03",
+            "delta": 0.006030359742150049
+          },
+          {
+            "fold": 2,
+            "task": "C01",
+            "delta": -0.022302591922845005
+          },
+          {
+            "fold": 2,
+            "task": "C02",
+            "delta": -0.005256680731364316
+          },
+          {
+            "fold": 2,
+            "task": "C03",
+            "delta": 0.004054897067997554
+          },
+          {
+            "fold": 3,
+            "task": "C01",
+            "delta": -0.019891500904159032
+          },
+          {
+            "fold": 3,
+            "task": "C02",
+            "delta": 0.0003164556962024223
+          },
+          {
+            "fold": 3,
+            "task": "C03",
+            "delta": 0.0009357454772301876
+          },
+          {
+            "fold": 4,
+            "task": "C01",
+            "delta": 0.00457102672292542
+          },
+          {
+            "fold": 4,
+            "task": "C02",
+            "delta": -0.005942334739803212
+          },
+          {
+            "fold": 4,
+            "task": "C03",
+            "delta": -0.004678727386150827
+          }
+        ],
+        "bootstrap": {
+          "replicates": 1000,
+          "seed": 20261210,
+          "strata": "task x fixed_fold x binary_label; exact stratum sizes",
+          "paired": true,
+          "conditional_fixed_oof": true,
+          "interval_method": "2.5 and 97.5 percentile of paired candidate-minus-baseline AUC",
+          "implementation": "fixed negative-score ordering plus weighted tie-aware rank counts"
+        },
+        "interpretation": [
+          "Conditional on the fixed existing OOF scores; no retraining or external generalization evaluation.",
+          "Repeated feature/model selection bias and correlated fitted training sets are not removed.",
+          "An interval containing zero does not establish equivalence or non-inferiority; no non-inferiority margin/test is provided."
+        ]
+      }
+    },
+    "task_d2_r50_mc1": {
+      "shared_xgb": {
+        "macro_auc": {
+          "candidate": 0.7469162497154925,
+          "baseline": 0.7445690863350766,
+          "delta": 0.002347163380415962,
+          "ci95": [
+            -0.0024754453123467636,
+            0.0072850777009586505
+          ]
+        },
+        "per_task": {
+          "C01": {
+            "candidate": 0.8055555555555556,
+            "baseline": 0.8003616636528029,
+            "delta": 0.0051938919027526564,
+            "ci95": [
+              -0.0067020795660036195,
+              0.01884945750452082
+            ]
+          },
+          "C02": {
+            "candidate": 0.7161342321738822,
+            "baseline": 0.7147223699606424,
+            "delta": 0.0014118622132397451,
+            "ci95": [
+              0.00012821848148538985,
+              0.002664910056849732
+            ]
+          },
+          "C03": {
+            "candidate": 0.71905896141704,
+            "baseline": 0.7186232253917844,
+            "delta": 0.0004357360252555953,
+            "ci95": [
+              -0.006205339420404915,
+              0.006504943382672625
+            ]
+          }
+        },
+        "fold_macro_deltas": [
+          0.007539026220987677,
+          0.0015423934085145863,
+          -0.0011287292725574716,
+          0.0021322318472833945,
+          0.0016508946978517347
+        ],
+        "cell_auc_deltas": [
+          {
+            "fold": 0,
+            "task": "C01",
+            "delta": 0.027124773960217063
+          },
+          {
+            "fold": 0,
+            "task": "C02",
+            "delta": 0.0019432773109244739
+          },
+          {
+            "fold": 0,
+            "task": "C03",
+            "delta": -0.006450972608177952
+          },
+          {
+            "fold": 1,
+            "task": "C01",
+            "delta": 0.0012055455093430423
+          },
+          {
+            "fold": 1,
+            "task": "C02",
+            "delta": 0.0017580872011252469
+          },
+          {
+            "fold": 1,
+            "task": "C03",
+            "delta": 0.0016635475150758028
+          },
+          {
+            "fold": 2,
+            "task": "C01",
+            "delta": -0.006630500301386233
+          },
+          {
+            "fold": 2,
+            "task": "C02",
+            "delta": 0.0014767932489451185
+          },
+          {
+            "fold": 2,
+            "task": "C03",
+            "delta": 0.0017675192347683666
+          },
+          {
+            "fold": 3,
+            "task": "C01",
+            "delta": 0.0018083182640143969
+          },
+          {
+            "fold": 3,
+            "task": "C02",
+            "delta": 0.000949367088607489
+          },
+          {
+            "fold": 3,
+            "task": "C03",
+            "delta": 0.00363901018922852
+          },
+          {
+            "fold": 4,
+            "task": "C01",
+            "delta": 0.0024613220815752346
+          },
+          {
+            "fold": 4,
+            "task": "C02",
+            "delta": 0.0009317862165963975
+          },
+          {
+            "fold": 4,
+            "task": "C03",
+            "delta": 0.001559575795383794
+          }
+        ],
+        "bootstrap": {
+          "replicates": 1000,
+          "seed": 20261210,
+          "strata": "task x fixed_fold x binary_label; exact stratum sizes",
+          "paired": true,
+          "conditional_fixed_oof": true,
+          "interval_method": "2.5 and 97.5 percentile of paired candidate-minus-baseline AUC",
+          "implementation": "fixed negative-score ordering plus weighted tie-aware rank counts"
+        },
+        "interpretation": [
+          "Conditional on the fixed existing OOF scores; no retraining or external generalization evaluation.",
+          "Repeated feature/model selection bias and correlated fitted training sets are not removed.",
+          "An interval containing zero does not establish equivalence or non-inferiority; no non-inferiority margin/test is provided."
+        ]
+      },
+      "nested_lr_xgb": {
+        "macro_auc": {
+          "candidate": 0.7469162497154925,
+          "baseline": 0.736691935905109,
+          "delta": 0.010224313810383578,
+          "ci95": [
+            0.0019353544017356526,
+            0.01998333541596218
+          ]
+        },
+        "per_task": {
+          "C01": {
+            "candidate": 0.8055555555555556,
+            "baseline": 0.7725637934498695,
+            "delta": 0.03299176210568611,
+            "ci95": [
+              0.008458408679927643,
+              0.059911844484629245
+            ]
+          },
+          "C02": {
+            "candidate": 0.7161342321738822,
+            "baseline": 0.7197489185547638,
+            "delta": -0.003614686380881582,
+            "ci95": [
+              -0.00717611269191219,
+              -9.517530640948991e-05
+            ]
+          },
+          "C03": {
+            "candidate": 0.71905896141704,
+            "baseline": 0.717763095710694,
+            "delta": 0.0012958657063459889,
+            "ci95": [
+              -0.0062004952834646705,
+              0.008062652413089084
+            ]
+          }
+        },
+        "fold_macro_deltas": [
+          0.040800090980591786,
+          0.001774494552671535,
+          -0.005367587554862996,
+          0.013501129943007228,
+          0.00041344113051045017
+        ],
+        "cell_auc_deltas": [
+          {
+            "fold": 0,
+            "task": "C01",
+            "delta": 0.13592525617842077
+          },
+          {
+            "fold": 0,
+            "task": "C02",
+            "delta": -0.00409663865546217
+          },
+          {
+            "fold": 0,
+            "task": "C03",
+            "delta": -0.009428344581183135
+          },
+          {
+            "fold": 1,
+            "task": "C01",
+            "delta": 0.000904159132007365
+          },
+          {
+            "fold": 1,
+            "task": "C02",
+            "delta": -0.0035864978902951927
+          },
+          {
+            "fold": 1,
+            "task": "C03",
+            "delta": 0.008005822416302766
+          },
+          {
+            "fold": 2,
+            "task": "C01",
+            "delta": -0.013562386980108254
+          },
+          {
+            "fold": 2,
+            "task": "C02",
+            "delta": -0.005555555555555647
+          },
+          {
+            "fold": 2,
+            "task": "C03",
+            "delta": 0.0030151798710750244
+          },
+          {
+            "fold": 3,
+            "task": "C01",
+            "delta": 0.032549728752260365
+          },
+          {
+            "fold": 3,
+            "task": "C02",
+            "delta": 0.0011954992967649902
+          },
+          {
+            "fold": 3,
+            "task": "C03",
+            "delta": 0.006758161779995997
+          },
+          {
+            "fold": 4,
+            "task": "C01",
+            "delta": 0.00914205344585084
+          },
+          {
+            "fold": 4,
+            "task": "C02",
+            "delta": -0.006030239099859447
+          },
+          {
+            "fold": 4,
+            "task": "C03",
+            "delta": -0.0018714909544603753
+          }
+        ],
+        "bootstrap": {
+          "replicates": 1000,
+          "seed": 20261210,
+          "strata": "task x fixed_fold x binary_label; exact stratum sizes",
+          "paired": true,
+          "conditional_fixed_oof": true,
+          "interval_method": "2.5 and 97.5 percentile of paired candidate-minus-baseline AUC",
+          "implementation": "fixed negative-score ordering plus weighted tie-aware rank counts"
+        },
+        "interpretation": [
+          "Conditional on the fixed existing OOF scores; no retraining or external generalization evaluation.",
+          "Repeated feature/model selection bias and correlated fitted training sets are not removed.",
+          "An interval containing zero does not establish equivalence or non-inferiority; no non-inferiority margin/test is provided."
+        ]
+      }
+    },
+    "task_oof_d2_r50_mc10": {
+      "shared_xgb": {
+        "macro_auc": {
+          "candidate": 0.7412867632894937,
+          "baseline": 0.7445690863350766,
+          "delta": -0.0032823230455828467,
+          "ci95": [
+            -0.008185958754218143,
+            0.001968569762352994
+          ]
+        },
+        "per_task": {
+          "C01": {
+            "candidate": 0.7948764315852923,
+            "baseline": 0.8003616636528029,
+            "delta": -0.005485232067510615,
+            "ci95": [
+              -0.018870052240305444,
+              0.007490707253365492
+            ]
+          },
+          "C02": {
+            "candidate": 0.7160252012197286,
+            "baseline": 0.7147223699606424,
+            "delta": 0.0013028312590861457,
+            "ci95": [
+              -0.000688861778888779,
+              0.003273789579122781
+            ]
+          },
+          "C03": {
+            "candidate": 0.7129586570634605,
+            "baseline": 0.7186232253917844,
+            "delta": -0.005664568328323849,
+            "ci95": [
+              -0.012548039660485058,
+              0.001385281385281366
+            ]
+          }
+        },
+        "fold_macro_deltas": [
+          -0.001226238477394448,
+          0.0020716767289647997,
+          -0.004517498104087969,
+          -0.01147966965362368,
+          -0.0012598857217728243
+        ],
+        "cell_auc_deltas": [
+          {
+            "fold": 0,
+            "task": "C01",
+            "delta": 2.220446049250313e-16
+          },
+          {
+            "fold": 0,
+            "task": "C02",
+            "delta": 0.0019782913165268257
+          },
+          {
+            "fold": 0,
+            "task": "C03",
+            "delta": -0.005657006748709947
+          },
+          {
+            "fold": 1,
+            "task": "C01",
+            "delta": 0.002712477396021651
+          },
+          {
+            "fold": 1,
+            "task": "C02",
+            "delta": 0.0025668073136428937
+          },
+          {
+            "fold": 1,
+            "task": "C03",
+            "delta": 0.0009357454772301876
+          },
+          {
+            "fold": 2,
+            "task": "C01",
+            "delta": -0.009342977697408106
+          },
+          {
+            "fold": 2,
+            "task": "C02",
+            "delta": 0.0013009845288326494
+          },
+          {
+            "fold": 2,
+            "task": "C03",
+            "delta": -0.005510501143688673
+          },
+          {
+            "fold": 3,
+            "task": "C01",
+            "delta": -0.020795660036166397
+          },
+          {
+            "fold": 3,
+            "task": "C02",
+            "delta": 0.0008087201125175358
+          },
+          {
+            "fold": 3,
+            "task": "C03",
+            "delta": -0.01445206903722207
+          },
+          {
+            "fold": 4,
+            "task": "C01",
+            "delta": 0.0
+          },
+          {
+            "fold": 4,
+            "task": "C02",
+            "delta": -0.00014064697608995314
+          },
+          {
+            "fold": 4,
+            "task": "C03",
+            "delta": -0.0036390101892282978
+          }
+        ],
+        "bootstrap": {
+          "replicates": 1000,
+          "seed": 20261210,
+          "strata": "task x fixed_fold x binary_label; exact stratum sizes",
+          "paired": true,
+          "conditional_fixed_oof": true,
+          "interval_method": "2.5 and 97.5 percentile of paired candidate-minus-baseline AUC",
+          "implementation": "fixed negative-score ordering plus weighted tie-aware rank counts"
+        },
+        "interpretation": [
+          "Conditional on the fixed existing OOF scores; no retraining or external generalization evaluation.",
+          "Repeated feature/model selection bias and correlated fitted training sets are not removed.",
+          "An interval containing zero does not establish equivalence or non-inferiority; no non-inferiority margin/test is provided."
+        ]
+      },
+      "nested_lr_xgb": {
+        "macro_auc": {
+          "candidate": 0.7412867632894937,
+          "baseline": 0.736691935905109,
+          "delta": 0.00459482738438477,
+          "ci95": [
+            -0.0033817767108010044,
+            0.013202861679261418
+          ]
+        },
+        "per_task": {
+          "C01": {
+            "candidate": 0.7948764315852923,
+            "baseline": 0.7725637934498695,
+            "delta": 0.022312638135422835,
+            "ci95": [
+              0.00107770745428973,
+              0.04767405063291141
+            ]
+          },
+          "C02": {
+            "candidate": 0.7160252012197286,
+            "baseline": 0.7197489185547638,
+            "delta": -0.0037237173350351815,
+            "ci95": [
+              -0.007308984933635906,
+              -0.0002313801575482522
+            ]
+          },
+          "C03": {
+            "candidate": 0.7129586570634605,
+            "baseline": 0.717763095710694,
+            "delta": -0.0048044386472334555,
+            "ci95": [
+              -0.012993038620767903,
+              0.002631406075729241
+            ]
+          }
+        },
+        "fold_macro_deltas": [
+          0.03203482628220966,
+          0.0023037778731217484,
+          -0.008756356386393493,
+          -0.00011077155789984694,
+          -0.002497339289114109
+        ],
+        "cell_auc_deltas": [
+          {
+            "fold": 0,
+            "task": "C01",
+            "delta": 0.10880048221820393
+          },
+          {
+            "fold": 0,
+            "task": "C02",
+            "delta": -0.0040616246498598185
+          },
+          {
+            "fold": 0,
+            "task": "C03",
+            "delta": -0.00863437872171513
+          },
+          {
+            "fold": 1,
+            "task": "C01",
+            "delta": 0.0024110910186859735
+          },
+          {
+            "fold": 1,
+            "task": "C02",
+            "delta": -0.002777777777777546
+          },
+          {
+            "fold": 1,
+            "task": "C03",
+            "delta": 0.007278020378457151
+          },
+          {
+            "fold": 2,
+            "task": "C01",
+            "delta": -0.016274864376130127
+          },
+          {
+            "fold": 2,
+            "task": "C02",
+            "delta": -0.005731364275668116
+          },
+          {
+            "fold": 2,
+            "task": "C03",
+            "delta": -0.004262840507382015
+          },
+          {
+            "fold": 3,
+            "task": "C01",
+            "delta": 0.009945750452079571
+          },
+          {
+            "fold": 3,
+            "task": "C02",
+            "delta": 0.001054852320675037
+          },
+          {
+            "fold": 3,
+            "task": "C03",
+            "delta": -0.011332917446454593
+          },
+          {
+            "fold": 4,
+            "task": "C01",
+            "delta": 0.006680731364275605
+          },
+          {
+            "fold": 4,
+            "task": "C02",
+            "delta": -0.0071026722925457975
+          },
+          {
+            "fold": 4,
+            "task": "C03",
+            "delta": -0.007070076939072467
+          }
+        ],
+        "bootstrap": {
+          "replicates": 1000,
+          "seed": 20261210,
+          "strata": "task x fixed_fold x binary_label; exact stratum sizes",
+          "paired": true,
+          "conditional_fixed_oof": true,
+          "interval_method": "2.5 and 97.5 percentile of paired candidate-minus-baseline AUC",
+          "implementation": "fixed negative-score ordering plus weighted tie-aware rank counts"
+        },
+        "interpretation": [
+          "Conditional on the fixed existing OOF scores; no retraining or external generalization evaluation.",
+          "Repeated feature/model selection bias and correlated fitted training sets are not removed.",
+          "An interval containing zero does not establish equivalence or non-inferiority; no non-inferiority margin/test is provided."
+        ]
+      }
+    },
+    "global_d2_r50_mc10": {
+      "shared_xgb": {
+        "macro_auc": {
+          "candidate": 0.7448444888399471,
+          "baseline": 0.7445690863350766,
+          "delta": 0.00027540250487056994,
+          "ci95": [
+            -0.0014899484525539616,
+            0.002142849714343755
+          ]
+        },
+        "per_task": {
+          "C01": {
+            "candidate": 0.8022905364677516,
+            "baseline": 0.8003616636528029,
+            "delta": 0.00192887281494869,
+            "ci95": [
+              -0.0029535864978902813,
+              0.007238547317661312
+            ]
+          },
+          "C02": {
+            "candidate": 0.7143286027491166,
+            "baseline": 0.7147223699606424,
+            "delta": -0.0003937672115258417,
+            "ci95": [
+              -0.0012268855854577925,
+              0.00046684011157205053
+            ]
+          },
+          "C03": {
+            "candidate": 0.7179143273029736,
+            "baseline": 0.7186232253917844,
+            "delta": -0.0007088980888108054,
+            "ci95": [
+              -0.0031448845913911432,
+              0.0014160711922720519
+            ]
+          }
+        },
+        "fold_macro_deltas": [
+          -0.00175966144519335,
+          -0.002330044990069391,
+          0.0029084114437329944,
+          0.0009758352760396161,
+          0.0015824722398433133
+        ],
+        "cell_auc_deltas": [
+          {
+            "fold": 0,
+            "task": "C01",
+            "delta": -0.005424954792043302
+          },
+          {
+            "fold": 0,
+            "task": "C02",
+            "delta": -5.2521008403250136e-05
+          },
+          {
+            "fold": 0,
+            "task": "C03",
+            "delta": 0.00019849146486683455
+          },
+          {
+            "fold": 1,
+            "task": "C01",
+            "delta": -0.006027727546714989
+          },
+          {
+            "fold": 1,
+            "task": "C02",
+            "delta": -0.0006504922644162692
+          },
+          {
+            "fold": 1,
+            "task": "C03",
+            "delta": -0.0003119151590766922
+          },
+          {
+            "fold": 2,
+            "task": "C01",
+            "delta": 0.010548523206751037
+          },
+          {
+            "fold": 2,
+            "task": "C02",
+            "delta": -0.0002637130801688148
+          },
+          {
+            "fold": 2,
+            "task": "C03",
+            "delta": -0.001559575795383572
+          },
+          {
+            "fold": 3,
+            "task": "C01",
+            "delta": 0.00421940928270037
+          },
+          {
+            "fold": 3,
+            "task": "C02",
+            "delta": -0.0006680731364275827
+          },
+          {
+            "fold": 3,
+            "task": "C03",
+            "delta": -0.0006238303181536065
+          },
+          {
+            "fold": 4,
+            "task": "C01",
+            "delta": 0.006329113924050667
+          },
+          {
+            "fold": 4,
+            "task": "C02",
+            "delta": -0.00033403656821373584
+          },
+          {
+            "fold": 4,
+            "task": "C03",
+            "delta": -0.0012476606363066578
+          }
+        ],
+        "bootstrap": {
+          "replicates": 1000,
+          "seed": 20261210,
+          "strata": "task x fixed_fold x binary_label; exact stratum sizes",
+          "paired": true,
+          "conditional_fixed_oof": true,
+          "interval_method": "2.5 and 97.5 percentile of paired candidate-minus-baseline AUC",
+          "implementation": "fixed negative-score ordering plus weighted tie-aware rank counts"
+        },
+        "interpretation": [
+          "Conditional on the fixed existing OOF scores; no retraining or external generalization evaluation.",
+          "Repeated feature/model selection bias and correlated fitted training sets are not removed.",
+          "An interval containing zero does not establish equivalence or non-inferiority; no non-inferiority margin/test is provided."
+        ]
+      },
+      "nested_lr_xgb": {
+        "macro_auc": {
+          "candidate": 0.7448444888399471,
+          "baseline": 0.736691935905109,
+          "delta": 0.008152552934838186,
+          "ci95": [
+            0.00124069926249991,
+            0.016234532309331348
+          ]
+        },
+        "per_task": {
+          "C01": {
+            "candidate": 0.8022905364677516,
+            "baseline": 0.7725637934498695,
+            "delta": 0.02972674301788214,
+            "ci95": [
+              0.01006906771147277,
+              0.05225989551938919
+            ]
+          },
+          "C02": {
+            "candidate": 0.7143286027491166,
+            "baseline": 0.7197489185547638,
+            "delta": -0.005420315805647169,
+            "ci95": [
+              -0.009017005061518289,
+              -0.0014976450495810016
+            ]
+          },
+          "C03": {
+            "candidate": 0.7179143273029736,
+            "baseline": 0.717763095710694,
+            "delta": 0.00015123159227958816,
+            "ci95": [
+              -0.007815648689011143,
+              0.007567628877672543
+            ]
+          }
+        },
+        "fold_macro_deltas": [
+          0.03150140331441076,
+          -0.002097943845912442,
+          -0.0013304468385725299,
+          0.01234473337176345,
+          0.0003450186725020288
+        ],
+        "cell_auc_deltas": [
+          {
+            "fold": 0,
+            "task": "C01",
+            "delta": 0.10337552742616041
+          },
+          {
+            "fold": 0,
+            "task": "C02",
+            "delta": -0.006092436974789894
+          },
+          {
+            "fold": 0,
+            "task": "C03",
+            "delta": -0.0027788805081383483
+          },
+          {
+            "fold": 1,
+            "task": "C01",
+            "delta": -0.006329113924050667
+          },
+          {
+            "fold": 1,
+            "task": "C02",
+            "delta": -0.005995077355836709
+          },
+          {
+            "fold": 1,
+            "task": "C03",
+            "delta": 0.006030359742150271
+          },
+          {
+            "fold": 2,
+            "task": "C01",
+            "delta": 0.003616636528029016
+          },
+          {
+            "fold": 2,
+            "task": "C02",
+            "delta": -0.00729606188466958
+          },
+          {
+            "fold": 2,
+            "task": "C03",
+            "delta": -0.00031191515907691425
+          },
+          {
+            "fold": 3,
+            "task": "C01",
+            "delta": 0.03496081977094634
+          },
+          {
+            "fold": 3,
+            "task": "C02",
+            "delta": -0.00042194092827008145
+          },
+          {
+            "fold": 3,
+            "task": "C03",
+            "delta": 0.0024953212726138707
+          },
+          {
+            "fold": 4,
+            "task": "C01",
+            "delta": 0.013009845288326272
+          },
+          {
+            "fold": 4,
+            "task": "C02",
+            "delta": -0.00729606188466958
+          },
+          {
+            "fold": 4,
+            "task": "C03",
+            "delta": -0.004678727386150827
+          }
+        ],
+        "bootstrap": {
+          "replicates": 1000,
+          "seed": 20261210,
+          "strata": "task x fixed_fold x binary_label; exact stratum sizes",
+          "paired": true,
+          "conditional_fixed_oof": true,
+          "interval_method": "2.5 and 97.5 percentile of paired candidate-minus-baseline AUC",
+          "implementation": "fixed negative-score ordering plus weighted tie-aware rank counts"
+        },
+        "interpretation": [
+          "Conditional on the fixed existing OOF scores; no retraining or external generalization evaluation.",
+          "Repeated feature/model selection bias and correlated fitted training sets are not removed.",
+          "An interval containing zero does not establish equivalence or non-inferiority; no non-inferiority margin/test is provided."
+        ]
+      }
+    }
+  },
+  "baselines": [
+    "shared_xgb",
+    "nested_lr_xgb"
+  ],
+  "replicates": 1000,
+  "seed": 20261210,
+  "same_consumer_weights_for_all_candidates": true,
+  "conditional_fixed_oof": true,
+  "auxiliary_intervals_performed": false,
+  "limitations": [
+    "Development-only fixed OOF analysis, not an independent or external test.",
+    "Earlier 113+33 evaluation objects and this fixed study reuse the same CV; paired bootstrap does not remove selection bias or retraining uncertainty.",
+    "Five overlapping training folds are not independent experiments. No non-inferiority or equivalence claim is made.",
+    "AP, trapezoidal PR-AUC, logloss and Brier are auxiliary point estimates, never replacement selection scores.",
+    "Pooled correction is one shallow model; private correction is three task models, so their total parameter/tree budgets are not identical.",
+    "All methods retain all 4670 personal features. No existing champion or frozen delivery is replaced.",
+    "Margin and error summaries are descriptive only; they never trigger reweighting, removal of consumers or additional parameter search."
+  ]
+}

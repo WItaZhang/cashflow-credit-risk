@@ -1,0 +1,43 @@
+{
+  "format_version": 1,
+  "source_project": "cashflow-development-only",
+  "scope": "Four fresh-study feature builders and the frozen all_extended schema. No records, trained models, row-level predictions, or evaluation results are included.",
+  "modification_policy": "Vendored source files and frozen schema are byte-for-byte copies; interface checks are in shared_residual/features.py.",
+  "files": [
+    {
+      "source_relative_path": "src/cashflow/features.py",
+      "source_sha256": "073be99e556d5dd15027de1632a7040c019f9a59f71a4c3461eefeacc87eef89",
+      "exported_relative_path": "shared_residual/vendor/features_original.py",
+      "exported_sha256": "073be99e556d5dd15027de1632a7040c019f9a59f71a4c3461eefeacc87eef89",
+      "byte_identical": true
+    },
+    {
+      "source_relative_path": "research_v2/src/features_v2.py",
+      "source_sha256": "3ed6209cfb74b5051e6f5974ebe96721c29fd2b3753290ff4119c18ada1578f5",
+      "exported_relative_path": "shared_residual/vendor/features_advanced.py",
+      "exported_sha256": "3ed6209cfb74b5051e6f5974ebe96721c29fd2b3753290ff4119c18ada1578f5",
+      "byte_identical": true
+    },
+    {
+      "source_relative_path": "research_v2/src/features_dynamics.py",
+      "source_sha256": "58adec32ba6b4bee37c786655c6f1233a26ffc777ec9f2c5085c56c443440671",
+      "exported_relative_path": "shared_residual/vendor/features_dynamics.py",
+      "exported_sha256": "58adec32ba6b4bee37c786655c6f1233a26ffc777ec9f2c5085c56c443440671",
+      "byte_identical": true
+    },
+    {
+      "source_relative_path": "research_v2/src/features_cycles.py",
+      "source_sha256": "06c8fca65a09ef01f6a596774732f238f5e09dcd97f6002fc908ffbf4d498093",
+      "exported_relative_path": "shared_residual/vendor/features_cycles.py",
+      "exported_sha256": "06c8fca65a09ef01f6a596774732f238f5e09dcd97f6002fc908ffbf4d498093",
+      "byte_identical": true
+    },
+    {
+      "source_relative_path": "deliverables/v2_external_eval/runtime/feature_schema.json",
+      "source_sha256": "f16a476e0e8373b38b556ef6565b960840946237c09512f7264388477e027bb7",
+      "exported_relative_path": "shared_residual/feature_schema.json",
+      "exported_sha256": "f16a476e0e8373b38b556ef6565b960840946237c09512f7264388477e027bb7",
+      "byte_identical": true
+    }
+  ]
+}

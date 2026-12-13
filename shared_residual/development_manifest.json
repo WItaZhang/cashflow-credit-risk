@@ -1,0 +1,63 @@
+{
+  "package_version": "development_only_v1",
+  "scope": "Checksums of the authorized development-only package. Records are not distributed.",
+  "consumer_count": 7186,
+  "files": {
+    "consumer_data.parquet": {
+      "sha256": "a3edf3ce418ff97a4fea15f2dc34fe338492d85101665d4ae1610277d3ef8667",
+      "rows": 7186
+    },
+    "cv_folds.parquet": {
+      "sha256": "dde4d488f3c212ba46a4a046a4adb135726f7808f641d95e40af877fd7e410dd",
+      "rows": 7186
+    },
+    "transactions/transactions_01.parquet": {
+      "sha256": "c23b318257de749b54197e40c535aeb819781f1e5276b34128c3d39c60dcfdac",
+      "rows": 633549
+    },
+    "transactions/transactions_02.parquet": {
+      "sha256": "ac3b3051119815341e966a59b13de62ec326f0385a6d75f2eeeaad460fe70cdb",
+      "rows": 646525
+    },
+    "transactions/transactions_03.parquet": {
+      "sha256": "26ab579eb432ff19b274a5ac2a82d0cfad7589f4e9b78e4989928a1afbf8a603",
+      "rows": 650671
+    },
+    "transactions/transactions_04.parquet": {
+      "sha256": "690b0efad64c1c6c4e3ea159d779f12fffc14382ca4f687cf641dde9e8cc58c4",
+      "rows": 686784
+    },
+    "transactions/transactions_05.parquet": {
+      "sha256": "d82c50129d88ca10de964d84dc960b57d93b928fe5b61541eaf7e4d6f1eeed81",
+      "rows": 670382
+    },
+    "transactions/transactions_06.parquet": {
+      "sha256": "b3caece45300712c0ea087339b098e5a671a511c6aeceb90c4d84a8af8fdde50",
+      "rows": 656058
+    },
+    "transactions/transactions_07.parquet": {
+      "sha256": "faa2fb1e335faa7c072ce6776f45d7b39512158f1c6177ac3aa83ec479cfceb0",
+      "rows": 646291
+    },
+    "transactions/transactions_08.parquet": {
+      "sha256": "dc7921a0bbd762a2b68f4f28496f528a2d8750fb8a18ee627c733a26e06505c4",
+      "rows": 676762
+    },
+    "transactions/transactions_09.parquet": {
+      "sha256": "171377f85d75fa741105c648a92eed1fd14b216db98977e01a850fc9a589e453",
+      "rows": 653483
+    },
+    "transactions/transactions_10.parquet": {
+      "sha256": "3c2a710d63dfe2cfa1cd0bc7e40b0ca7d525104490d880038f1fba1cb1e03011",
+      "rows": 615483
+    },
+    "transactions/transactions_11.parquet": {
+      "sha256": "a7ed084d2efba550b92e59f330cf43510974eb260955903e927571252fd9aaed",
+      "rows": 680797
+    },
+    "transactions/transactions_12.parquet": {
+      "sha256": "c3128b91746a24f2840216f09019ff3d55dc291c2931d2af6c92a47bf137fab6",
+      "rows": 148695
+    }
+  }
+}
